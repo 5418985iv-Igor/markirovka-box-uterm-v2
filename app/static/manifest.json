@@ -1,0 +1,16 @@
+{
+  "name": "Ю-Терм. Маркировка",
+  "short_name": "Ю-Терм",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#1f6b3c",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/static/img/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}
